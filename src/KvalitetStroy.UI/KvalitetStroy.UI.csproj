@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.2.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\KvalitetStroy.Core\KvalitetStroy.Core.csproj" />
+    <ProjectReference Include="..\KvalitetStroy.Data\KvalitetStroy.Data.csproj" />
+    <ProjectReference Include="..\KvalitetStroy.Exchange\KvalitetStroy.Exchange.csproj" />
+  </ItemGroup>
+</Project>
