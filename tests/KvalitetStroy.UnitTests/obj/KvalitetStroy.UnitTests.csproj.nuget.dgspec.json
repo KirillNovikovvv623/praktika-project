@@ -1,0 +1,208 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\проект\\kvalitet-stroy-ais-docs\\tests\\KvalitetStroy.UnitTests\\KvalitetStroy.UnitTests.csproj": {}
+  },
+  "projects": {
+    "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Core\\KvalitetStroy.Core.csproj": {
+      "version": "1.2.0",
+      "restore": {
+        "projectUniqueName": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Core\\KvalitetStroy.Core.csproj",
+        "projectName": "KvalitetStroy.Core",
+        "projectPath": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Core\\KvalitetStroy.Core.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Exchange\\KvalitetStroy.Exchange.csproj": {
+      "version": "1.2.0",
+      "restore": {
+        "projectUniqueName": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Exchange\\KvalitetStroy.Exchange.csproj",
+        "projectName": "KvalitetStroy.Exchange",
+        "projectPath": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Exchange\\KvalitetStroy.Exchange.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Exchange\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Core\\KvalitetStroy.Core.csproj": {
+                "projectPath": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Core\\KvalitetStroy.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\проект\\kvalitet-stroy-ais-docs\\tests\\KvalitetStroy.UnitTests\\KvalitetStroy.UnitTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\проект\\kvalitet-stroy-ais-docs\\tests\\KvalitetStroy.UnitTests\\KvalitetStroy.UnitTests.csproj",
+        "projectName": "KvalitetStroy.UnitTests",
+        "projectPath": "D:\\проект\\kvalitet-stroy-ais-docs\\tests\\KvalitetStroy.UnitTests\\KvalitetStroy.UnitTests.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "D:\\проект\\kvalitet-stroy-ais-docs\\tests\\KvalitetStroy.UnitTests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Core\\KvalitetStroy.Core.csproj": {
+                "projectPath": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Core\\KvalitetStroy.Core.csproj"
+              },
+              "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Exchange\\KvalitetStroy.Exchange.csproj": {
+                "projectPath": "D:\\проект\\kvalitet-stroy-ais-docs\\src\\KvalitetStroy.Exchange\\KvalitetStroy.Exchange.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

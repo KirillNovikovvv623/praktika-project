@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\KvalitetStroy.Core\KvalitetStroy.Core.csproj" />
+    <ProjectReference Include="..\..\src\KvalitetStroy.Exchange\KvalitetStroy.Exchange.csproj" />
+  </ItemGroup>
+</Project>
